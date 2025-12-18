@@ -10,7 +10,6 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "Fanstosee · AI Sports Cinema",
   description: "The Debate Ends Here - Worlds First AI Sports Generation Platform For Fantasy Matches",
-  generator: "v0.app",
 }
 
 export default function RootLayout({
